@@ -126,6 +126,8 @@ docker-compose.override.yml
 *.pem
 *.key
 *.crt
+# ...but this is a source module (a secrets *loader*), not a secret file:
+!ai-backend/src/config/secrets.py
 
 # Test data (optional - uncomment if not tracking)
 # test_data/
