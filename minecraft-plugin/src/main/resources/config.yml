@@ -1,0 +1,110 @@
+# ============================================
+# Wardian Configuration
+# ============================================
+# Get your API key from: https://app.wardian.gg
+# Documentation: https://wardian.gg/docs
+# ============================================
+
+api:
+  # Your API key (REQUIRED)
+  # Get this from the dashboard after signing up at app.wardian.gg
+  key: "your_api_key_here"
+
+  # API endpoint URL (DO NOT CHANGE unless instructed by support)
+  url: "https://api.wardian.gg"
+
+  # Request timeout in seconds
+  # How long to wait for API response before giving up
+  # Claude AI typically responds in 3-6 seconds
+  timeout: 10
+
+  # Enable/disable the plugin
+  # Set to false to temporarily disable AI moderation
+  enabled: true
+
+fallback:
+  # What to do when API is unavailable
+  # Options:
+  #   "allow" - Let messages through (recommended for most servers)
+  #   "block" - Block all messages as a precaution
+  mode: "allow"
+
+  # Log API failures to console
+  log-failures: true
+
+actions:
+  # Enable or disable specific action types
+  # If disabled, the action will be logged but not executed
+  enable-warn: true
+  enable-mute: true
+  enable-kick: true
+
+  # Message prefix for all action messages
+  # Use & for color codes (e.g., &c = red, &e = yellow)
+  message-prefix: "&7[&eWardian&7]&r "
+
+  # Custom messages sent to players for each action type
+  warn-message: "&cWarning: Your message violated server rules. This is a warning."
+  mute-message: "&cYou have been muted for violating chat rules."
+  kick-message: "Kicked for chat violations. Please review server rules."
+
+notifications:
+  # Notify online admins of moderation actions
+  notify-admins: true
+
+  # Permission node for receiving notifications
+  # Players with this permission will see moderation alerts
+  admin-permission: "aimod.notify"
+
+logging:
+  # Log all moderation actions to console
+  log-actions: true
+
+  # Log all chat messages (even allowed ones) - VERY VERBOSE
+  # Only enable for debugging
+  log-all-messages: false
+
+  # Log API request/response details
+  log-api-calls: false
+
+# ============================================
+# WEEK 3: ADVANCED CONFIGURATION OPTIONS
+# ============================================
+
+moderation:
+  # Retry configuration for failed API calls
+  retryAttempts: 3
+  retryDelay: 1000  # milliseconds
+
+  # Response caching to reduce duplicate API calls
+  cacheSize: 100
+  cacheTtl: 300000  # 5 minutes in milliseconds
+
+  # Pre-filter configuration
+  preFilter:
+    enabled: true
+    spamDetection: true
+    capsDetection: true
+    urlDetection: true
+    maxCapsPercentage: 70  # 70% caps or more is considered shouting
+
+  # Metrics collection and reporting
+  metrics:
+    enabled: true
+    reportInterval: 300  # seconds (5 minutes)
+    includePlayerStats: true
+
+# Action customization (Week 3 enhancements)
+actions:
+  # Delay before executing action (gives players time to see the warning)
+  actionDelay: 3  # seconds
+
+  # Ban message (in addition to existing warn, mute, kick messages above)
+  ban-message: "Banned for severe rule violations. Contact server staff if you believe this is an error."
+
+# Debug configuration
+debug:
+  enabled: false
+  logRequests: false   # Log all API requests
+  logResponses: false  # Log all API responses
+  logTimings: false    # Log timing information for performance analysis

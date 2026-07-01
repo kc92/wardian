@@ -1,0 +1,11 @@
+{
+  "API Key": "your_api_key_here",
+  "API URL": "https://api.wardian.gg/v1/moderate",
+  "Server ID": "rust-server-1",
+  "Enable Moderation": true,
+  "Log All Messages": false,
+  "Auto-Execute Actions": true,
+  "Mute Duration (seconds)": 300,
+  "Kick Reason": "Kicked by AI Moderator",
+  "Ban Reason": "Banned by AI Moderator"
+}

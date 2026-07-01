@@ -1,0 +1,36 @@
+Proprietary License
+
+Copyright (c) 2025 Wardian AI Moderation Platform
+
+All rights reserved.
+
+This software and associated documentation files (the "Software") are proprietary
+and confidential to Wardian.
+
+PERMITTED USE:
+1. Server operators may install and use the Software on their game servers
+2. Server operators may modify configuration files for their own servers
+3. Server operators may share configuration best practices with other users
+
+PROHIBITED ACTIONS:
+1. You may NOT redistribute, sublicense, or sell copies of the Software
+2. You may NOT modify, reverse engineer, or create derivative works
+3. You may NOT remove or modify any proprietary notices or labels
+4. You may NOT use the Software without a valid Wardian account and API key
+
+REQUIREMENTS:
+- Valid Wardian account (free or paid)
+- Active API key from dashboard.wardian.gg
+- Compliance with Wardian Terms of Service
+
+DISCLAIMER:
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+For licensing inquiries, contact: legal@wardian.gg
+For support, contact: support@wardian.gg

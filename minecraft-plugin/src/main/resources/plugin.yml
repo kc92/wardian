@@ -1,0 +1,39 @@
+name: Wardian
+version: 1.0.6
+main: com.aimod.plugin.AiModeratorPlugin
+api-version: 1.20
+author: Wardian Team
+description: Wardian - AI-powered game moderation for Minecraft servers
+website: https://wardian.gg
+
+permissions:
+  aimod.notify:
+    description: Receive moderation notifications
+    default: op
+  aimod.bypass:
+    description: Bypass AI moderation (use with caution!)
+    default: false
+  aimod.reload:
+    description: Reload configuration
+    default: op
+  aimod.stats:
+    description: View moderation statistics
+    default: op
+  aimod.use:
+    description: Access to Wardian commands
+    default: op
+  aimod.admin:
+    description: Full admin access to Wardian
+    default: op
+    children:
+      aimod.notify: true
+      aimod.reload: true
+      aimod.stats: true
+      aimod.use: true
+
+commands:
+  aimod:
+    description: Wardian main command
+    usage: /aimod <reload|stats|help>
+    permission: aimod.use
+    aliases: [aimoderator, aim, wardian]

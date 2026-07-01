@@ -1,0 +1,7 @@
+name=Wardian AI Moderation
+id=WardianMod
+description=AI-powered chat moderation for Project Zomboid servers. Automatically detects and handles toxic behavior, spam, and harassment.
+poster=poster.png
+url=https://wardian.gg
+modversion=1.0.0
+pzversion=41.78
